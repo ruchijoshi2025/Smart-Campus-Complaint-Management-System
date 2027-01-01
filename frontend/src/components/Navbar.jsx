@@ -19,10 +19,10 @@ const Navbar = () => {
 
           <div>
             <h1 className="text-lg font-bold text-gray-800">
-              Smart Campus
+              CampusCare
             </h1>
             <p className="text-xs text-gray-500">
-              Complaint Management System
+              Smart Campus Complaint Management System
             </p>
           </div>
         </Link>

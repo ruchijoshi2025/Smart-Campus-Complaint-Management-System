@@ -11,6 +11,7 @@ import Login from './pages/Login'
 import Register from './pages/Register'
 import Departments from './pages/Departments'
 import StudentDashboard from './pages/StudentDashboard'
+import SubmitComplaint from './pages/SubmitComplaint'
 
 function App() {
   return (
@@ -25,7 +26,8 @@ function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
         <Route path="/departments" element={<Departments />} />
-        <Route path="/studentDashboard" element={<StudentDashboard/>} />
+        <Route path="/student-dashboard" element={<StudentDashboard />} />
+        <Route path="/submit-complaint" element={<SubmitComplaint />} />
       </Routes>
     
     <Footer />
