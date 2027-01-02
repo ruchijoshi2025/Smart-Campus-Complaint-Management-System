@@ -1,353 +1,351 @@
-import React from "react";
-import { Link } from "react-router-dom";
-
-const departments = [
-  { icon: "💻", name: "Computer Department", desc: "Computer labs, internet and technical issues." },
-  { icon: "⚡", name: "Electrical Department", desc: "Lighting, electrical equipment and power issues." },
-  { icon: "🏗️", name: "Civil Department", desc: "Building maintenance and infrastructure issues." },
-  { icon: "📚", name: "Library Department", desc: "Library facilities, books and reading room issues." },
-  { icon: "🏢", name: "Administration", desc: "Administrative services and student-related issues." },
-  { icon: "🔧", name: "Maintenance Department", desc: "General repairs, cleanliness and campus facilities." },
-];
-
-const steps = [
-  { number: "01", icon: "👤", title: "Register / Login", desc: "Login to the system using your account credentials." },
-  { number: "02", icon: "📝", title: "Submit Complaint", desc: "Describe the issue and select the complaint category." },
-  { number: "03", icon: "🏢", title: "Department Review", desc: "The assigned department reviews and handles the complaint." },
-  { number: "04", icon: "📊", title: "Track Resolution", desc: "Check complaint status and view resolution updates." },
-];
-
-const advantages = [
-  { icon: "🚀", title: "Easy to Use", desc: "Simple and user-friendly complaint submission." },
-  { icon: "🔍", title: "Transparency", desc: "Clear complaint status and progress updates." },
-  { icon: "🎯", title: "Proper Assignment", desc: "Complaints assigned to relevant departments." },
-  { icon: "🔔", title: "Notifications", desc: "Stay informed about complaint updates." },
-];
+import React from "react"
+import { Link } from "react-router-dom"
 
 const Home = () => {
   return (
-    <main className="min-h-screen bg-white text-slate-800">
+    <div className="w-full">
 
-      {/* HERO SECTION */}
-      <section id="home" className="relative overflow-hidden bg-gradient-to-r from-blue-50 via-white to-indigo-50 px-6 py-20 lg:px-20 lg:py-28">
+      {/* Hero Section */}
+      <section className="bg-gradient-to-r from-blue-50 via-white to-indigo-50 min-h-[600px] flex items-center">
+        <div className="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-12 items-center">
 
-        <div className="absolute -right-20 top-10 h-72 w-72 rounded-full bg-blue-100/60 blur-3xl" />
-        <div className="absolute -left-20 bottom-0 h-60 w-60 rounded-full bg-indigo-100/50 blur-3xl" />
-
-        <div className="relative mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-2">
-
-          {/* LEFT CONTENT */}
+          {/* Left Content */}
           <div>
-
-            <span className="inline-block rounded-full border border-blue-100 bg-blue-100/70 px-4 py-2 text-xs font-semibold tracking-wide text-blue-700">
-              ✦ Smart Campus Solution
+            <span className="inline-block bg-cyan-100 text-cyan-700 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+              Smart Campus Solution
             </span>
 
-            <h1 className="mt-7 text-4xl font-extrabold leading-tight text-slate-900 sm:text-5xl lg:text-6xl">
+            <h1 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight mb-6">
               Your Campus,
-              <span className="text-blue-600"> Your Voice,</span>
-              <br />
+              <span className="text-cyan-500"> Your Voice, </span>
               Our Responsibility.
             </h1>
 
-            <p className="mt-6 max-w-xl text-base leading-8 text-slate-500">
+            <p className="text-gray-600 text-lg leading-relaxed mb-8">
               A smarter way to report campus issues, track complaints,
               and connect with the right department.
               Making campus life better through transparency and technology.
             </p>
 
-            <div className="mt-8 flex flex-wrap gap-4">
-
+            <div className="flex flex-wrap gap-4">
               <Link
                 to="/login"
-                className="rounded-lg bg-blue-600 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-blue-200 transition duration-300 hover:-translate-y-1 hover:bg-blue-700"
+                className="px-5 py-2.5 bg-gradient-to-r from-cyan-500 to-blue-600 text-white rounded-xl font-semibold shadow-md shadow-blue-500/20 hover:shadow-lg hover:shadow-blue-500/30 hover:-translate-y-0.5 transition-all duration-300"
               >
-                Submit a Complaint →
+                Submit a Complaint
               </Link>
 
               <Link
                 to="/about"
-                className="rounded-lg border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-slate-600 transition duration-300 hover:-translate-y-1 hover:border-blue-500 hover:text-blue-600"
+                className="px-5 py-2.5 text-cyan-600 border border-cyan-700 rounded-xl font-semibold hover:bg-blue-50 hover:shadow-md transition-all duration-300"
               >
-                Learn More →
+                Learn More
               </Link>
-
             </div>
-
-            <div className="mt-8 flex flex-wrap gap-6 text-sm text-slate-500">
-              <span>✓ Easy Complaint Submission</span>
-              <span>✓ Transparent Tracking</span>
-            </div>
-
           </div>
 
-          {/* RIGHT CARD */}
-          <div className="relative mx-auto w-full max-w-md">
+          {/* Right Content */}
+          <div className="flex justify-center">
+            <div className="bg-white p-8 rounded-3xl shadow-xl border border-gray-100 max-w-md w-full">
 
-            <div className="absolute -inset-5 rounded-3xl bg-blue-100/70 blur-2xl" />
-
-            <div className="relative rounded-2xl border border-slate-100 bg-white p-8 shadow-xl shadow-slate-200/70 transition duration-300 hover:-translate-y-2">
-
-              <div className="mb-7 flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-3xl">
-                🏫
+              <div className="bg-blue-100 w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
+                <span className="text-3xl">🏫</span>
               </div>
 
-              <h2 className="text-2xl font-bold text-slate-800">
+              <h2 className="text-2xl font-bold text-gray-800 mb-3">
                 A Better Campus Experience
               </h2>
 
-              <p className="mt-3 text-sm leading-7 text-slate-500">
+              <p className="text-gray-600 leading-relaxed mb-6">
                 Report problems, stay updated and get solutions
                 through a simple and organized complaint system.
               </p>
 
-              <div className="my-6 h-px bg-slate-100" />
-
-              {[
-                "Easy Complaint Submission",
-                "Department-wise Assignment",
-                "Complaint Status Tracking",
-              ].map((item) => (
-                <div key={item} className="mb-5 flex items-center gap-3">
-                  <span className="flex h-7 w-7 items-center justify-center rounded-full bg-green-50 text-sm font-bold text-green-600">
-                    ✓
-                  </span>
-                  <span className="text-sm font-medium text-slate-600">
-                    {item}
-                  </span>
+              <div className="space-y-4">
+                <div className="flex items-center gap-3">
+                  <span className="text-green-500 text-xl">✓</span>
+                  <p className="text-gray-700">Easy Complaint Submission</p>
                 </div>
-              ))}
+
+                <div className="flex items-center gap-3">
+                  <span className="text-green-500 text-xl">✓</span>
+                  <p className="text-gray-700">Department-wise Assignment</p>
+                </div>
+
+                <div className="flex items-center gap-3">
+                  <span className="text-green-500 text-xl">✓</span>
+                  <p className="text-gray-700">Complaint Status Tracking</p>
+                </div>
+              </div>
 
             </div>
-
           </div>
+
         </div>
       </section>
 
-      {/* ABOUT SECTION */}
-      <section id="about" className="px-6 py-20 lg:px-20">
+      {/* About Section */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
 
-        <div className="mx-auto max-w-7xl">
-
-          <div className="mx-auto mb-14 max-w-2xl text-center">
-            <span className="text-xs font-bold uppercase tracking-[3px] text-blue-600">
+          <div className="text-center mb-14">
+            <span className="text-cyan-600 font-semibold uppercase tracking-wider text-sm">
               About Our System
             </span>
 
-            <h2 className="mt-4 text-3xl font-bold text-slate-900 sm:text-4xl">
-              Making Campus Management
-              <span className="text-blue-600"> Smarter.</span>
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-3">
+              Making Campus Management Smarter
             </h2>
 
-            <p className="mt-5 leading-8 text-slate-500">
+            <p className="text-gray-600 max-w-2xl mx-auto mt-4 leading-relaxed">
               Smart Campus Complaint Management System provides a
               centralized platform where students can report campus
               issues and departments can manage them efficiently.
             </p>
           </div>
 
-          <div className="grid gap-7 md:grid-cols-3">
+          <div className="grid md:grid-cols-3 gap-8">
 
-            {[
-              ["📝", "Easy Reporting", "Students can easily submit complaints with relevant details through a simple platform."],
-              ["🏢", "Department Management", "Complaints are assigned to the appropriate departments for effective management."],
-              ["📊", "Status Tracking", "Students can track complaint progress and stay informed about updates."],
-            ].map(([icon, title, desc]) => (
+            <div className="p-8 bg-blue-50 rounded-2xl hover:shadow-lg transition">
+              <div className="text-4xl mb-5">📝</div>
+              <h3 className="text-xl font-bold text-gray-800 mb-3">
+                Easy Reporting
+              </h3>
+              <p className="text-gray-600 leading-relaxed">
+                Students can easily submit complaints with
+                relevant details through a simple platform.
+              </p>
+            </div>
 
-              <div
-                key={title}
-                className="rounded-xl border border-slate-100 bg-white p-8 shadow-md shadow-slate-100 transition duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-xl"
-              >
-                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-3xl">
-                  {icon}
-                </div>
+            <div className="p-8 bg-indigo-50 rounded-2xl hover:shadow-lg transition">
+              <div className="text-4xl mb-5">🏢</div>
+              <h3 className="text-xl font-bold text-gray-800 mb-3">
+                Department Management
+              </h3>
+              <p className="text-gray-600 leading-relaxed">
+                Complaints are assigned to the appropriate
+                departments for effective management.
+              </p>
+            </div>
 
-                <h3 className="text-xl font-bold text-slate-800">{title}</h3>
-
-                <p className="mt-4 text-sm leading-7 text-slate-500">{desc}</p>
-
-              </div>
-
-            ))}
+            <div className="p-8 bg-sky-50 rounded-2xl hover:shadow-lg transition">
+              <div className="text-4xl mb-5">📊</div>
+              <h3 className="text-xl font-bold text-gray-800 mb-3">
+                Status Tracking
+              </h3>
+              <p className="text-gray-600 leading-relaxed">
+                Students can track complaint progress and
+                stay informed about updates.
+              </p>
+            </div>
 
           </div>
         </div>
       </section>
 
-      {/* HOW IT WORKS */}
-      <section id="process" className="bg-slate-50 px-6 py-20 lg:px-20">
 
-        <div className="mx-auto max-w-7xl">
+      {/* How It Works Section */}
+      <section className="py-20 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-6">
 
-          <div className="mb-14 text-center">
-            <span className="text-xs font-bold uppercase tracking-[3px] text-blue-600">
+          <div className="text-center mb-14">
+            <span className="text-cyan-600 font-semibold uppercase tracking-wider text-sm">
               Simple Process
             </span>
 
-            <h2 className="mt-4 text-3xl font-bold text-slate-900 sm:text-4xl">
-              How It <span className="text-blue-600">Works.</span>
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-3">
+              How It Works
             </h2>
 
-            <p className="mt-4 text-slate-500">
+            <p className="text-gray-600 mt-4">
               Four simple steps to resolve campus complaints.
             </p>
           </div>
 
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-7">
 
-            {steps.map((step) => (
+            <div className="bg-white p-7 rounded-2xl shadow-sm hover:shadow-lg transition">
+              <span className="text-cyan-600 text-3xl font-bold">01</span>
+              <h3 className="text-lg font-bold mt-5 mb-3">
+                Register / Login
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Login to the system using your account credentials.
+              </p>
+            </div>
 
-              <div
-                key={step.number}
-                className="rounded-xl border border-slate-100 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-lg"
-              >
+            <div className="bg-white p-7 rounded-2xl shadow-sm hover:shadow-lg transition">
+              <span className="text-cyan-600 text-3xl font-bold">02</span>
+              <h3 className="text-lg font-bold mt-5 mb-3">
+                Submit Complaint
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Describe the issue and select the complaint category.
+              </p>
+            </div>
 
-                <div className="flex items-center justify-between">
-                  <span className="text-4xl font-extrabold text-blue-100">
-                    {step.number}
-                  </span>
+            <div className="bg-white p-7 rounded-2xl shadow-sm hover:shadow-lg transition">
+              <span className="text-cyan-600 text-3xl font-bold">03</span>
+              <h3 className="text-lg font-bold mt-5 mb-3">
+                Department Review
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                The assigned department reviews and handles the complaint.
+              </p>
+            </div>
 
-                  <span className="text-3xl">{step.icon}</span>
-                </div>
-
-                <h3 className="mt-7 text-lg font-bold text-slate-800">
-                  {step.title}
-                </h3>
-
-                <p className="mt-3 text-sm leading-7 text-slate-500">
-                  {step.desc}
-                </p>
-
-              </div>
-
-            ))}
+            <div className="bg-white p-7 rounded-2xl shadow-sm hover:shadow-lg transition">
+              <span className="text-cyan-600 text-3xl font-bold">04</span>
+              <h3 className="text-lg font-bold mt-5 mb-3">
+                Track Resolution
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Check complaint status and view resolution updates.
+              </p>
+            </div>
 
           </div>
         </div>
       </section>
 
-      {/* DEPARTMENTS */}
-      <section id="departments" className="px-6 py-20 lg:px-20">
+      {/* Departments Section */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
 
-        <div className="mx-auto max-w-7xl">
-
-          <div className="mb-14 text-center">
-            <span className="text-xs font-bold uppercase tracking-[3px] text-blue-600">
+          <div className="text-center mb-14">
+            <span className="text-cyan-600 font-semibold uppercase tracking-wider text-sm">
               Our Departments
             </span>
 
-            <h2 className="mt-4 text-3xl font-bold text-slate-900 sm:text-4xl">
-              Departments <span className="text-blue-600">We Serve.</span>
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-3">
+              Departments We Serve
             </h2>
 
-            <p className="mx-auto mt-5 max-w-xl leading-7 text-slate-500">
+            <p className="text-gray-600 mt-4 max-w-2xl mx-auto">
               Complaints are managed by dedicated departments
               to ensure organized and efficient solutions.
             </p>
           </div>
 
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
 
-            {departments.map((dept) => (
-
+            {[
+              {
+                icon: "💻",
+                name: "Computer Department",
+                desc: "Computer labs, internet and technical issues."
+              },
+              {
+                icon: "⚡",
+                name: "Electrical Department",
+                desc: "Lighting, electrical equipment and power issues."
+              },
+              {
+                icon: "🏗️",
+                name: "Civil Department",
+                desc: "Building maintenance and infrastructure issues."
+              },
+              {
+                icon: "📚",
+                name: "Library Department",
+                desc: "Library facilities, books and reading room issues."
+              },
+              {
+                icon: "🏢",
+                name: "Administration",
+                desc: "Administrative services and student-related issues."
+              },
+              {
+                icon: "🔧",
+                name: "Maintenance Department",
+                desc: "General repairs, cleanliness and campus facilities."
+              }
+            ].map((dept, index) => (
               <div
-                key={dept.name}
-                className="group rounded-xl border border-slate-100 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-xl"
+                key={index}
+                className="group p-7 border border-gray-200 rounded-2xl hover:border-blue-500 hover:shadow-xl transition duration-300"
               >
-
-                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-3xl transition group-hover:bg-blue-100">
+                <div className="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center text-3xl mb-5 group-hover:bg-blue-100 transition">
                   {dept.icon}
                 </div>
 
-                <h3 className="text-lg font-bold text-slate-800">
+                <h3 className="text-xl font-bold text-gray-800 mb-3">
                   {dept.name}
                 </h3>
 
-                <p className="mt-3 text-sm leading-7 text-slate-500">
+                <p className="text-gray-600 leading-relaxed text-sm">
                   {dept.desc}
                 </p>
-
-                <div className="mt-5 text-right font-semibold text-blue-600">
-                  ↗
-                </div>
-
               </div>
-
             ))}
 
           </div>
         </div>
       </section>
 
-      {/* WHY CHOOSE US */}
-      <section id="features" className="bg-blue-50/60 px-6 py-20 lg:px-20">
 
-        <div className="mx-auto max-w-7xl">
+      {/* Why Choose Us Section */}
+      <section className="py-20 bg-blue-50">
+        <div className="max-w-7xl mx-auto px-6">
 
-          <div className="mb-14 text-center">
-            <span className="text-xs font-bold uppercase tracking-[3px] text-blue-600">
+          <div className="text-center mb-14">
+            <span className="text-cyan-600 font-semibold uppercase tracking-wider text-sm">
               Our Advantages
             </span>
 
-            <h2 className="mt-4 text-3xl font-bold text-slate-900 sm:text-4xl">
-              Why Choose <span className="text-blue-600">Smart Campus?</span>
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-3">
+              Why Choose Smart Campus?
             </h2>
           </div>
 
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-7">
 
-            {advantages.map((item) => (
-
+            {[
+              {
+                icon: "🚀",
+                title: "Easy to Use",
+                desc: "Simple and user-friendly complaint submission."
+              },
+              {
+                icon: "🔍",
+                title: "Transparency",
+                desc: "Clear complaint status and progress updates."
+              },
+              {
+                icon: "🎯",
+                title: "Proper Assignment",
+                desc: "Complaints assigned to relevant departments."
+              },
+              {
+                icon: "🔔",
+                title: "Notifications",
+                desc: "Stay informed about complaint updates."
+              }
+            ].map((item, index) => (
               <div
-                key={item.title}
-                className="rounded-xl border border-blue-100 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-lg"
+                key={index}
+                className="bg-white p-7 rounded-2xl text-center shadow-sm hover:shadow-lg transition"
               >
-
-                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-3xl">
+                <div className="text-4xl mb-5">
                   {item.icon}
                 </div>
 
-                <h3 className="text-lg font-bold text-slate-800">
+                <h3 className="text-lg font-bold text-gray-800 mb-3">
                   {item.title}
                 </h3>
 
-                <p className="mt-3 text-sm leading-7 text-slate-500">
+                <p className="text-gray-600 text-sm leading-relaxed">
                   {item.desc}
                 </p>
-
               </div>
-
             ))}
 
           </div>
         </div>
       </section>
 
-      {/* BOTTOM CTA */}
-      <section className="px-6 py-20 lg:px-20">
-        <div className="mx-auto max-w-7xl rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-600 px-7 py-14 text-center text-white shadow-xl shadow-blue-200 sm:px-12">
+    </div>
+  )
+}
 
-          <h2 className="text-3xl font-bold sm:text-4xl">
-            Your Campus, Your Voice!
-          </h2>
-
-          <p className="mx-auto mt-5 max-w-xl leading-7 text-blue-100">
-            Help make your campus better by reporting issues
-            through our Smart Campus Complaint Management System.
-          </p>
-
-          <Link
-            to="/login"
-            className="mt-8 inline-block rounded-lg bg-white px-7 py-3.5 font-bold text-blue-600 transition hover:-translate-y-1 hover:bg-blue-50"
-          >
-            Submit Your Complaint →
-          </Link>
-
-        </div>
-      </section>
-
-    </main>
-  );
-};
-
-export default Home;
+export default Home

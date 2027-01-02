@@ -44,7 +44,7 @@ const SubmitComplaint = () => {
 
         {/* Heading */}
         <div className="text-center mb-10">
-          <span className="text-blue-600 font-semibold text-sm uppercase tracking-wider">
+          <span className="text-cyan-600 font-semibold text-sm uppercase tracking-wider">
             Student Portal
           </span>
 
@@ -185,7 +185,7 @@ const SubmitComplaint = () => {
 
               <button
                 type="submit"
-                className="flex-1 bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition shadow-md"
+                className="px-5 py-2.5 bg-gradient-to-r from-cyan-500 to-blue-600 text-white rounded-xl font-semibold shadow-md shadow-blue-500/20 hover:shadow-lg hover:shadow-blue-500/30 hover:-translate-y-0.5 transition-all duration-300"
               >
                 Submit Complaint
               </button>
@@ -202,7 +202,7 @@ const SubmitComplaint = () => {
                   });
                   setImage(null);
                 }}
-                className="flex-1 border border-gray-300 text-gray-700 py-3 rounded-lg font-semibold hover:bg-gray-100 transition"
+                className="px-5 py-2.5 text-cyan-600 border border-cyan-700 rounded-xl font-semibold hover:bg-blue-50 hover:shadow-md transition-all duration-300"
               >
                 Reset Form
               </button>

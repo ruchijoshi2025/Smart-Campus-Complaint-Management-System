@@ -40,7 +40,7 @@ const Navbar = () => {
             </h1>
 
             <p className="text-[10px] font-bold text-gray-500 tracking-[3px] uppercase">
-              Complaint Management
+              Complaint Management System
             </p>
           </div>
 
@@ -73,7 +73,7 @@ const Navbar = () => {
 
           <Link
             to="/login"
-            className="px-5 py-2.5 text-blue-600 border border-blue-500 rounded-xl font-semibold hover:bg-blue-50 hover:shadow-md transition-all duration-300"
+            className="px-5 py-2.5 text-cyan-600 border border-cyan-700 rounded-xl font-semibold hover:bg-blue-50 hover:shadow-md transition-all duration-300"
           >
             Login
           </Link>

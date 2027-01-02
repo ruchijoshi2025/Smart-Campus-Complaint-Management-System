@@ -7,8 +7,8 @@ const StudentDashboard = () => {
       title: "Total Complaints",
       count: "12",
       icon: "📋",
-      color: "bg-blue-100",
-      text: "text-blue-600",
+      color: "bg-cyan-100",
+      text: "text-cyan-600",
     },
     {
       title: "Pending",
@@ -87,7 +87,7 @@ const StudentDashboard = () => {
 
           <Link
             to="/submit-complaint"
-            className="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition"
+            className="px-5 py-2.5 bg-gradient-to-r from-cyan-500 to-blue-600 text-white rounded-xl font-semibold shadow-md shadow-blue-500/20 hover:shadow-lg hover:shadow-blue-500/30 hover:-translate-y-0.5 transition-all duration-300"
           >
             + Submit Complaint
           </Link>
